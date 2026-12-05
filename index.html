@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Masroor | Cloud &amp; AI Delivery Leader | Healthcare &amp; Financial Services</title>
+<meta name="description" content="Muhammad Masroor – Sr. Manager, Technology Architecture & Delivery at Accenture. 20+ years leading cloud transformation, agentic AI adoption and enterprise delivery in healthcare and financial services. New Jersey, USA.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Muhammad Masroor | Cloud & AI Delivery Leader">
+<meta property="og:description" content="20+ years leading cloud transformation, agentic AI adoption and enterprise delivery in healthcare and financial services.">
+<meta property="og:image" content="https://pro.masroor.info/photo.jpg">
+<meta property="og:url" content="https://pro.masroor.info/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.png">
+<style>
+:root{
+  --bg:#060b18; --bg2:#0b1326; --card:rgba(255,255,255,.035); --line:rgba(255,255,255,.09);
+  --txt:#eef2ff; --mut:#9aa6c4; --a1:#2dd4bf; --a2:#6366f1; --a3:#f59e0b;
+  --grad:linear-gradient(100deg,#2dd4bf 0%,#60a5fa 45%,#a78bfa 100%);
+  --r:16px; --max:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--txt);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+section{padding:96px 0;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--a1)}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--a1);border-radius:2px}
+h2{font-size:clamp(28px,4vw,42px);line-height:1.15;margin:12px 0 18px;letter-spacing:-.02em}
+.lead{color:var(--mut);max-width:720px;font-size:17px}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* background */
+.bg{position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+   radial-gradient(900px 600px at 10% -10%,rgba(45,212,191,.16),transparent 60%),
+   radial-gradient(800px 600px at 100% 10%,rgba(99,102,241,.18),transparent 60%),
+   radial-gradient(700px 500px at 50% 110%,rgba(167,139,250,.12),transparent 60%),var(--bg)}
+.bg::after{content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);
+  background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 30%,#000 30%,transparent 75%)}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+nav.scrolled{background:rgba(6,11,24,.82);backdrop-filter:blur(14px);border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700}
+.logo b{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--grad);color:#06121f;font-size:14px}
+.links{display:flex;gap:4px}
+.links a{padding:8px 14px;border-radius:999px;font-size:14px;color:var(--mut);transition:.2s}
+.links a:hover,.links a.active{color:var(--txt);background:rgba(255,255,255,.07)}
+.burger{display:none;background:none;border:0;color:var(--txt);font-size:24px;cursor:pointer}
+
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:100px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1px solid rgba(45,212,191,.35);background:rgba(45,212,191,.08);border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.12em;color:#99f6e4;text-transform:uppercase}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--a1);box-shadow:0 0 0 0 rgba(45,212,191,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(45,212,191,0)}100%{box-shadow:0 0 0 0 rgba(45,212,191,0)}}
+.hi{font-size:24px;color:var(--mut);margin-top:26px}
+.hero h1{font-size:clamp(42px,7vw,78px);line-height:1.02;letter-spacing:-.035em;margin:4px 0 14px}
+.role{font-size:clamp(18px,2.2vw,22px);font-weight:600}
+.typed{font-size:clamp(17px,2vw,20px);color:var(--a1);margin-top:6px;min-height:1.7em}
+.typed::after{content:"|";margin-left:2px;animation:blink 1s steps(1) infinite;color:var(--txt)}
+@keyframes blink{50%{opacity:0}}
+.meta{display:flex;flex-wrap:wrap;gap:18px;color:var(--mut);font-size:14px;margin-top:18px}
+.meta span{display:inline-flex;gap:6px;align-items:center}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;font-size:15px;border:1px solid var(--line);background:rgba(255,255,255,.04);transition:.2s}
+.btn:hover{border-color:rgba(255,255,255,.3);transform:translateY(-2px)}
+.btn.primary{background:var(--grad);color:#06121f;border:0}
+.btn svg{width:18px;height:18px}
+
+.orbit{position:relative;aspect-ratio:1;max-width:500px;width:100%;margin:0 auto}
+.ring{position:absolute;inset:14%;border-radius:50%;padding:5px;background:conic-gradient(from 0deg,#2dd4bf,#60a5fa,#a78bfa,#2dd4bf);animation:spin 10s linear infinite}
+.ring::after{content:"";position:absolute;inset:-16px;border-radius:50%;border:1px dashed rgba(255,255,255,.12)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.photo{position:absolute;inset:calc(14% + 6px);border-radius:50%;overflow:hidden;background:#111;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.chip{position:absolute;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap;
+  background:rgba(11,19,38,.88);border:1px solid var(--line);backdrop-filter:blur(6px);animation:float 6s ease-in-out infinite;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.chip::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c,var(--a1))}
+@keyframes float{50%{transform:translateY(-8px)}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:-30px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;text-align:center}
+.stat .n{font-size:38px;font-weight:800;letter-spacing:-.02em}
+.stat .l{color:var(--mut);font-size:13px;margin-top:2px}
+
+/* marquee */
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;margin-top:70px;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.track{display:flex;gap:44px;width:max-content;animation:scroll 40s linear infinite}
+.track span{color:var(--mut);font-weight:600;font-size:15px;white-space:nowrap}
+.track span::before{content:"◆";color:var(--a2);margin-right:44px;font-size:10px;vertical-align:middle}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* about */
+.about{display:grid;grid-template-columns:1.25fr .75fr;gap:48px}
+.about p{color:#c9d2ea;margin-bottom:16px}
+.about p strong{color:var(--txt)}
+.side{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;align-self:start}
+.side h3{font-size:15px;margin-bottom:14px}
+.side li{list-style:none;display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;color:#c9d2ea}
+.side li:last-child{border:0}
+.side li::before{content:"✓";color:var(--a1);font-weight:800}
+
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;transition:.25s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-4px);border-color:rgba(45,212,191,.35)}
+.card .num{font-size:13px;font-weight:800;color:var(--a1);letter-spacing:.1em}
+.card h3{font-size:19px;margin:10px 0 8px}
+.card p{color:var(--mut);font-size:15px}
+
+/* skills */
+.skillgroups{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:40px}
+.sg{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.sg h3{font-size:16px;margin-bottom:14px;display:flex;gap:10px;align-items:center}
+.sg h3 i{font-style:normal;font-size:20px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{padding:6px 12px;border-radius:999px;font-size:13px;background:rgba(255,255,255,.05);border:1px solid var(--line);color:#d5dcf0}
+
+/* timeline */
+.timeline{margin-top:44px;position:relative;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--a1),var(--a2),transparent)}
+.job{position:relative;margin-bottom:22px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px}
+.job::before{content:"";position:absolute;left:-31px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--a1)}
+.job.current::before{background:var(--a1);box-shadow:0 0 0 6px rgba(45,212,191,.18)}
+.job .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px}
+.job h3{font-size:18px}
+.job .co{color:var(--a1);font-weight:600}
+.job .when{color:var(--mut);font-size:13px;white-space:nowrap}
+.job ul{margin:12px 0 0 18px;color:#c9d2ea;font-size:15px}
+.job li{margin:4px 0}
+.job details summary{cursor:pointer;color:var(--mut);font-size:13px;margin-top:10px;list-style:none}
+.job details summary::-webkit-details-marker{display:none}
+.job details summary::before{content:"+ ";color:var(--a1);font-weight:800}
+.job details[open] summary::before{content:"− "}
+
+/* certs */
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-top:40px}
+.cert{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.cert .ic{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:13px;color:#06121f}
+.cert h4{font-size:15px;line-height:1.35}
+.cert p{color:var(--mut);font-size:13px;margin-top:3px}
+
+/* edu & community */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+.item{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border:0}
+.item .yr{flex:none;width:96px;color:var(--a1);font-weight:700;font-size:14px}
+.item h4{font-size:16px}
+.item p{color:var(--mut);font-size:14px}
+
+/* contact */
+.contact{text-align:center;background:linear-gradient(135deg,rgba(45,212,191,.12),rgba(99,102,241,.14));border:1px solid var(--line);border-radius:28px;padding:64px 28px}
+.contact .ctas{justify-content:center}
+footer{padding:36px 0;color:var(--mut);font-size:13px;text-align:center}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:960px){
+  .hero .wrap,.about,.two{grid-template-columns:1fr}
+  .hero{padding-top:110px}
+  .orbit{max-width:380px;order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)} .stats .stat:last-child{grid-column:span 2}
+  .grid3{grid-template-columns:1fr 1fr} .skillgroups{grid-template-columns:1fr}
+  .links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:rgba(6,11,24,.97);padding:12px 24px;border-bottom:1px solid var(--line)}
+  .links.open{display:flex} .burger{display:block}
+}
+@media (max-width:600px){
+  section{padding:72px 0} .grid3{grid-template-columns:1fr}
+  .chip{font-size:10.5px;padding:4px 9px}
+  .item .yr{width:78px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+
+<nav id="nav">
+  <div class="wrap">
+    <a href="#top" class="logo"><b>MM</b>Muhammad Masroor</a>
+    <button class="burger" id="burger" aria-label="Menu">☰</button>
+    <div class="links" id="links">
+      <a href="#about">About</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#experience">Experience</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="badge"><i></i>Cloud · AI · Enterprise Delivery</span>
+      <p class="hi">Hi, I'm</p>
+      <h1 class="grad">Muhammad Masroor</h1>
+      <p class="role">Sr. Manager, Technology Architecture &amp; Delivery</p>
+      <p class="typed" id="typed" aria-live="polite"></p>
+      <div class="meta">
+        <span>📍 New Jersey, USA</span>
+        <span>🏥 Healthcare &amp; Financial Services</span>
+        <span>⏱ 20+ years in technology</span>
+      </div>
+      <div class="ctas">
+        <a class="btn primary" href="#contact" data-track="pro-contact">Get in touch →</a>
+        <a class="btn" href="https://www.linkedin.com/in/mmasroor/" target="_blank" rel="noopener" data-track="pro-linkedin">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          LinkedIn</a>
+      </div>
+    </div>
+    <div class="orbit" aria-hidden="true">
+      <div class="ring"></div>
+      <div class="photo"><img src="photo.jpg" alt="" width="600" height="600"></div>
+      <span class="chip" style="top:4%;left:30%;--c:#f59e0b">AWS</span>
+      <span class="chip" style="top:12%;right:2%;--c:#a78bfa;animation-delay:-1s">Agentic AI</span>
+      <span class="chip" style="top:36%;right:-4%;--c:#60a5fa;animation-delay:-2s">Google Cloud</span>
+      <span class="chip" style="top:60%;right:-2%;--c:#2dd4bf;animation-delay:-3s">SAFe 6 SPC</span>
+      <span class="chip" style="bottom:8%;right:10%;--c:#f472b6;animation-delay:-4s">Generative AI</span>
+      <span class="chip" style="bottom:1%;left:30%;--c:#60a5fa;animation-delay:-1.5s">Azure</span>
+      <span class="chip" style="bottom:16%;left:-2%;--c:#2dd4bf;animation-delay:-2.5s">Cloud Migration</span>
+      <span class="chip" style="top:44%;left:-6%;--c:#f59e0b;animation-delay:-3.5s">Compliance</span>
+      <span class="chip" style="top:18%;left:-2%;--c:#a78bfa;animation-delay:-.5s">DevOps</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats reveal">
+    <div class="stat"><div class="n grad" data-count="20" data-suffix="+">0</div><div class="l">Years in technology</div></div>
+    <div class="stat"><div class="n grad" data-count="14">0</div><div class="l">Professional certifications</div></div>
+    <div class="stat"><div class="n grad" data-count="8">0</div><div class="l">Organizations served</div></div>
+    <div class="stat"><div class="n grad" data-count="3">0</div><div class="l">Countries: USA · UAE · Pakistan</div></div>
+    <div class="stat"><div class="n grad" data-count="40" data-suffix="%">0</div><div class="l">Faster project timelines (TIAA)</div></div>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track" id="track">
+    <span>AWS</span><span>Google Cloud</span><span>Microsoft Azure</span><span>Agentic AI</span><span>Generative AI</span><span>LLM Copilots</span><span>AI Governance</span><span>Cloud Migration</span><span>DevOps &amp; CI/CD</span><span>Microservices</span><span>SAFe 6</span><span>Scrum</span><span>TOGAF</span><span>ITIL</span><span>Six Sigma</span><span>SaaS</span><span>Release Management</span><span>Test Automation</span><span>Healthcare Compliance</span><span>Financial Services</span>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="reveal">
+      <span class="eyebrow">About me</span>
+      <h2>I turn cloud and AI ambition into <span class="grad">outcomes that ship.</span></h2>
+      <p>I'm a technology leader with more than two decades of experience across <strong>healthcare and financial services</strong>. I lead cloud transformation, delivery management and enterprise modernization programs that have to work in regulated environments, where security, compliance and reliability are not optional.</p>
+      <p>At <strong>Accenture</strong>, I lead initiatives that move organizations from AI experimentation to <strong>enterprise-scale adoption</strong>: LLM-powered copilots, chatbots and knowledge assistants, agent-based automation of real workflows, and the governance, security and compliance frameworks that make AI safe to run in production.</p>
+      <p>My path runs from building banking CRM and ATM switch software in Karachi, through electronic-channel banking in Dubai, to leading global delivery for firms such as TIAA, Clarivate and Accenture in the U.S. That range lets me sit with executives on strategy, then work with engineers on the trade-offs that decide whether it actually works.</p>
+      <p>I'm a strong believer in <strong>Agile, servant leadership and mentoring</strong>. Building high-performing, cross-functional teams, and a culture of continuous improvement, is the part of the job I enjoy most.</p>
+    </div>
+    <aside class="side reveal">
+      <h3>Key strengths</h3>
+      <ul>
+        <li>End-to-end cloud delivery leadership on AWS, Azure and Google Cloud</li>
+        <li>Generative &amp; agentic AI adoption with governance and measurable ROI</li>
+        <li>Healthcare and financial regulatory compliance</li>
+        <li>Customer success and executive stakeholder engagement</li>
+        <li>Agile delivery at scale, risk mitigation and program governance</li>
+        <li>Mentoring teams and driving continuous improvement</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section id="expertise">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">What I bring</span>
+      <h2>Leadership where technology <span class="grad">meets the business</span></h2>
+      <p class="lead">Tools change every year. These are the capabilities organizations hire me for.</p>
+    </div>
+    <div class="grid3">
+      <div class="card reveal"><div class="num">01</div><h3>AI from pilot to production</h3><p>Copilots, knowledge assistants and agentic workflows embedded into real business processes, with value tracked in cost, cycle time and customer experience.</p></div>
+      <div class="card reveal"><div class="num">02</div><h3>Cloud-first transformation</h3><p>Strategy, migration and cloud-native modernization across AWS, Azure and GCP, aligned with executive goals and enterprise risk standards.</p></div>
+      <div class="card reveal"><div class="num">03</div><h3>Regulated-industry delivery</h3><p>Secure, compliant solutions for healthcare, banking and insurance, where getting it wrong is expensive.</p></div>
+      <div class="card reveal"><div class="num">04</div><h3>Agile at scale</h3><p>SAFe practice consultant leading release planning, follow-the-sun delivery and CI/CD that cut project timelines by 40%.</p></div>
+      <div class="card reveal"><div class="num">05</div><h3>AI governance &amp; security</h3><p>Frameworks for responsible AI covering security, compliance and human oversight, backed by cyber-defense and AI governance training.</p></div>
+      <div class="card reveal"><div class="num">06</div><h3>People &amp; teams</h3><p>Coaching product owners and Scrum Masters, running offshore delivery centers, and building teams that own outcomes.</p></div>
+    </div>
+
+    <div class="skillgroups">
+      <div class="sg reveal"><h3><i>🤖</i>AI &amp; Data</h3><div class="tags"><span>Agentic AI Development</span><span>Agentic Workflows</span><span>Generative AI</span><span>LLM Copilots &amp; Chatbots</span><span>Prompt Engineering</span><span>Machine Learning</span><span>AI Governance</span><span>Business Process Automation</span></div></div>
+      <div class="sg reveal"><h3><i>☁️</i>Cloud &amp; Engineering</h3><div class="tags"><span>AWS</span><span>Google Cloud</span><span>Microsoft Azure</span><span>Cloud Migration</span><span>Microservices</span><span>DevOps</span><span>CI/CD</span><span>SaaS</span><span>Java</span><span>Test Automation</span><span>Cybersecurity</span></div></div>
+      <div class="sg reveal"><h3><i>🧭</i>Delivery &amp; Governance</h3><div class="tags"><span>Program Management</span><span>Scaled Agile Framework</span><span>Agile Methodologies</span><span>Release Management</span><span>Service Delivery</span><span>Product Development</span><span>Risk Mitigation</span><span>TOGAF</span><span>ITIL</span><span>Six Sigma</span></div></div>
+      <div class="sg reveal"><h3><i>🤝</i>Leadership</h3><div class="tags"><span>Organizational Leadership</span><span>Executive Stakeholder Management</span><span>Client Success</span><span>Coaching &amp; Mentoring</span><span>Facilitation</span><span>Offshore Delivery Centers</span><span>Go-to-Market Strategy</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Experience</span>
+      <h2>Two decades, <span class="grad">three continents</span></h2>
+    </div>
+    <div class="timeline">
+      <div class="job current reveal">
+        <div class="top"><div><h3>Sr. Manager, Technology Architecture &amp; Delivery</h3><div class="co">Accenture</div></div><div class="when">Jan 2022 – Present · Morristown, NJ</div></div>
+        <ul>
+          <li>Leads Generative AI and agentic AI initiatives that improve customer experience, operational efficiency and decision-making.</li>
+          <li>Partners with executive leadership to define AI-driven digital transformation and cloud-first strategy.</li>
+          <li>Delivers LLM-powered chatbots, copilots and enterprise knowledge assistants, plus agent-based automation with intelligent escalation.</li>
+        </ul>
+        <details><summary>More</summary><ul>
+          <li>Created AI governance, security and compliance frameworks aligned to enterprise risk standards.</li>
+          <li>Integrated GenAI into Agile and DevOps pipelines to enable AI-first operating models.</li>
+          <li>Drove AI adoption and value-realization programs with measurable productivity, cost and CX outcomes.</li>
+          <li>Executive liaison translating business use cases into scalable, deliverable technology solutions.</li>
+        </ul></details>
+      </div>
+      <div class="job reveal">
+        <div class="top"><div><h3>Sr. Director, Client Success</h3><div class="co">Visionet Systems Inc.</div></div><div class="when">Jul 2021 – Dec 2021 · Cranbury, NJ</div></div>
+        <ul>
+          <li>Worked with directors and C-level executives to shape solutions around business needs.</li>
+          <li>Managed an offshore development center delivering cloud solutions; coached Product Owners and Scrum Masters.</li>
+          <li>Identified process inefficiencies and cost reductions while ensuring quality client delivery.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="top"><div><h3>Director, Product Delivery Management</h3><div class="co">Clarivate</div></div><div class="when">Apr 2019 – May 2021</div></div>
+        <ul>
+          <li>Owned the end-to-end product lifecycle, vision, strategy and roadmap for IP management SaaS products.</li>
+          <li>Championed microservices, data science and machine learning; defined release planning and customer enablement.</li>
+          <li>Built go-to-market strategy and product performance metrics from continuous customer feedback.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="top"><div><h3>Delivery Manager – Principal</h3><div class="co">TIAA</div></div><div class="when">Jan 2017 – Mar 2019 · Iselin, NJ</div></div>
+        <ul>
+          <li>Led vertical and horizontal teams modernizing legacy applications with a microservices refactoring approach.</li>
+          <li>Cut project timelines by <strong>40%</strong> by combining Agile, follow-the-sun delivery and CI/CD best practices.</li>
+          <li>Partnered with architecture to redesign a legacy application from scratch for easier maintenance and higher ROI.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="top"><div><h3>Agile Solution Delivery Manager</h3><div class="co">EWS</div></div><div class="when">Nov 2012 – Dec 2016 · New York Metro</div></div>
+        <ul>
+          <li>Led software teams through the Agile delivery model with a servant-leadership style.</li>
+          <li>Ran sprint and release planning, demos and retrospectives; negotiated MVP scope with Product Owners.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="top"><div><h3>Project Manager – Mobile Solutions Delivery</h3><div class="co">Service2Media</div></div><div class="when">Feb 2012 – Oct 2012 · Dubai, UAE</div></div>
+        <ul><li>Delivered hybrid mobile apps for news organizations including Al Jazeera, Gulf News and The National across iOS, Android, BlackBerry and Windows.</li></ul>
+      </div>
+      <div class="job reveal">
+        <div class="top"><div><h3>Projects Manager – Electronic Channels Delivery</h3><div class="co">Commercial Bank of Dubai</div></div><div class="when">May 2008 – Jan 2012 · Dubai, UAE</div></div>
+        <ul>
+          <li>Member of the team that shaped the bank's three-year strategy with Boston Consulting Group; led the CBD Direct self-service banking initiative.</li>
+          <li>Re-launched a fully revamped CRM across all branches and the call center; managed internet, ATM, SMS, mobile and phone-banking integrations.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="top"><div><h3>Implementation Lead Engineer · Senior Software Engineer</h3><div class="co">Avanza Solutions</div></div><div class="when">Mar 2003 – Apr 2008 · Karachi &amp; Dubai</div></div>
+        <ul>
+          <li>Led CRM product development and ISO 8583 middleware for alternative delivery channels; implemented CRM at banks including Meezan Bank, Dubai Islamic Bank and UBL.</li>
+          <li>Built and customized an ATM switch for clients in the Middle East and North Africa.</li>
+          <li>Received the <strong>PASHA ICT Merit Award 2006</strong> for the Unison CRM product.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Certifications</span>
+      <h2>Credentials across <span class="grad">AI, cloud and delivery</span></h2>
+    </div>
+    <div class="certs" id="certs"></div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Education &amp; community</span>
+      <h2>Always learning, <span class="grad">always giving back</span></h2>
+    </div>
+    <div class="two">
+      <div class="side reveal">
+        <h3>Education</h3>
+        <div class="item"><div class="yr">2026 – 2028</div><div><h4>M.S., Cyber Defense</h4><p>Dakota State University (in progress)</p></div></div>
+        <div class="item"><div class="yr">1998 – 2002</div><div><h4>BCIT, Software Engineering</h4><p>NED University of Engineering &amp; Technology</p></div></div>
+        <div class="item"><div class="yr">1993 – 1997</div><div><h4>Matriculation, Computer Science</h4><p>Pakistan Steel Cadet College</p></div></div>
+      </div>
+      <div class="side reveal">
+        <h3>Community leadership</h3>
+        <div class="item"><div class="yr">2025 – 2028</div><div><h4>Vice President, NEDATS</h4><p>NED University alumni association</p></div></div>
+        <div class="item"><div class="yr">2023 – 2026</div><div><h4>President, Hadeedian North America Chapter</h4><p>Alumni of Pakistan Steel Cadet College</p></div></div>
+        <div class="item"><div class="yr">2006</div><div><h4>PASHA ICT Merit Award</h4><p>For the Unison CRM product</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact reveal">
+      <span class="eyebrow">Contact</span>
+      <h2>Let's build something <span class="grad">that matters.</span></h2>
+      <p class="lead" style="margin:0 auto">Open to conversations about cloud and AI transformation, delivery leadership and advisory work in healthcare and financial services.</p>
+      <div class="ctas">
+        <a class="btn primary" href="https://www.linkedin.com/in/mmasroor/" target="_blank" rel="noopener" data-track="pro-linkedin-contact">Message me on LinkedIn →</a>
+        <a class="btn" href="mailto:muhammad.masroor@nedats.net" data-track="pro-email">✉️ Email</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="yr"></span> Muhammad Masroor · New Jersey, USA</footer>
+
+<script>
+(function () {
+  // Certifications
+  var certs = [
+    ['Claude Certified Architect – Foundations', 'Anthropic', '2026', 'AI', '#d97757'],
+    ['AI Cybersecurity and Governance', 'Columbia+', '2026', 'CU', '#60a5fa'],
+    ['AWS Certified Solutions Architect – Professional', 'Amazon Web Services', '2021', 'AWS', '#f59e0b'],
+    ['AWS Certified Database – Specialty', 'Amazon Web Services', '2024', 'AWS', '#f59e0b'],
+    ['AWS Certified Security – Specialty', 'Amazon Web Services', '2022', 'AWS', '#f59e0b'],
+    ['AWS Certified Solutions Architect – Associate', 'Amazon Web Services', '2020', 'AWS', '#f59e0b'],
+    ['Professional Cloud Architect', 'Google Cloud', '2023', 'GCP', '#34d399'],
+    ['SAFe® 6 Practice Consultant (SPC)', 'Scaled Agile, Inc.', '2023', 'SAFe', '#2dd4bf'],
+    ['SAFe® 6 Product Owner / Product Manager', 'Scaled Agile, Inc.', '2023', 'SAFe', '#2dd4bf'],
+    ['SAFe® 6 Agilist', 'Scaled Agile, Inc.', '2023', 'SAFe', '#2dd4bf'],
+    ['Certified ScrumMaster®', 'Scrum Alliance', '2013', 'CSM', '#a78bfa'],
+    ['TOGAF® 9 Certified', 'The Open Group', '2010', 'TOG', '#818cf8'],
+    ['ITIL® v3 Foundation', 'UK Office of Government Commerce', '', 'ITIL', '#f472b6'],
+    ['Six Sigma Green Belt', 'DNV', '', '6σ', '#94a3b8']
+  ];
+  document.getElementById('certs').innerHTML = certs.map(function (c) {
+    return '<div class="cert reveal"><div class="ic" style="background:' + c[4] + '">' + c[3] + '</div><div><h4>' + c[0] + '</h4><p>' + c[1] + (c[2] ? ' · ' + c[2] : '') + '</p></div></div>';
+  }).join('');
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // duplicate marquee for seamless loop
+  var t = document.getElementById('track'); t.innerHTML += t.innerHTML;
+
+  // typed headline
+  var phrases = [
+    'I turn AI pilots into production value.',
+    'I lead cloud transformation in regulated industries.',
+    'I build high-performing global delivery teams.',
+    'I connect executive strategy to engineering reality.'
+  ];
+  var el = document.getElementById('typed'), pi = 0, ci = 0, del = false;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) { el.textContent = phrases[0]; }
+  else (function tick() {
+    var p = phrases[pi];
+    el.textContent = p.slice(0, ci);
+    if (!del && ci < p.length) { ci++; setTimeout(tick, 45); }
+    else if (!del) { del = true; setTimeout(tick, 1900); }
+    else if (ci > 0) { ci--; setTimeout(tick, 22); }
+    else { del = false; pi = (pi + 1) % phrases.length; setTimeout(tick, 300); }
+  })();
+
+  // nav state + mobile menu
+  var nav = document.getElementById('nav'), links = document.getElementById('links');
+  addEventListener('scroll', function () { nav.classList.toggle('scrolled', scrollY > 20); }, { passive: true });
+  document.getElementById('burger').onclick = function () { links.classList.toggle('open'); };
+  links.addEventListener('click', function () { links.classList.remove('open'); });
+
+  // reveal + counters + active nav link
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('in');
+      e.target.querySelectorAll('[data-count]').forEach(function (n) {
+        var end = +n.dataset.count, suf = n.dataset.suffix || '', s = performance.now();
+        (function step(now) {
+          var k = Math.min(1, (now - s) / 1200);
+          n.textContent = Math.round(end * (1 - Math.pow(1 - k, 3))) + suf;
+          if (k < 1) requestAnimationFrame(step);
+        })(s);
+      });
+      io.unobserve(e.target);
+    });
+  }, { threshold: .15 });
+  document.querySelectorAll('.reveal').forEach(function (r) { io.observe(r); });
+
+  var secs = document.querySelectorAll('section[id]');
+  var so = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) links.querySelectorAll('a').forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id); });
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  secs.forEach(function (s) { so.observe(s); });
+})();
+</script>
+<script>window.STATS_API = 'https://masroor-stats.mmasroor.workers.dev'; window.STATS_SITE = 'pro';</script>
+<script src="track.js" defer></script>
+</body>
+</html>
